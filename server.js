@@ -1,5 +1,6 @@
 const express = require('express');
 const path = require('path');
+const session = require('express-session');
 
 const app = express();
 const PORT = 3002;
@@ -7,6 +8,13 @@ const PORT = 3002;
 // Middleware
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
+app.use(
+    session({
+        secret: 'my-secret-key',
+        resave: false,
+        saveUninitialized: false
+    })
+);
 
 // Static Files
 app.use(express.static(path.join(__dirname, 'frontend')));
@@ -15,6 +23,7 @@ app.get('/', (req, res) => {
         path.join(__dirname, 'frontend', 'index.html')
     );
 });
+
 // Routes
 app.use('/auth', require('./backend/routes/authRoute'));
 app.use('/employee', require('./backend/routes/employeeRoute'));

@@ -11,29 +11,37 @@
 
 <body>
     <div class="container">
-        
-        <form id="registerForm">
-            <h2>User Register</h2>
-            <div class=" form_data">
-                <label for="customerName">Name</label>
-                <input type="text"id="customerName"placeholder="Enter Name" >
+        <div class = 'form_container'>
+            <div class = reg-form-header>
+                <h2>Get started Application</h2>
+                <h4>Sign up see products</h4>
+                <div class = 'back-btn' id = backbtn> &#60; </div>
             </div>
-            <div class=" form_data">
-                <label for="reg_username">Phone No</label>
-                <input type="text"id="mobile_no"placeholder="Enter Phone No" >
-            </div>
-            <div class=" form_data">
-                <label for="reg_username">UserName</label>
-                <input type="text"id="reg_username"placeholder="Enter UserName" >
-            </div>
-            <div class="form_data">
-                <label for="reg_password">Password</label>  
-                <input type="password"id="reg_password"placeholder="Enter password" >
-            </div>
-            <div class = btn_sec>
-                <button type="submit">Register</button>
-            </div>
-        </form>
+            <form id="registerForm">
+                <div class=" form_data">
+                    <label for="mobile_no">Mobile Number Or email</label>
+                    <input type="text"id="mobile_no"placeholder="mobile number Or email" >
+                </div>
+                <div class = 'hints-sec'>
+                    <p>You may receive notifications from us </p><span><a href="#">Learn more Information</a>  </span>
+                </div>
+                <div class="form_data">
+                    <label for="reg_password">Password</label>  
+                    <input type="password"id="reg_password"placeholder="Enter password" >
+                </div>
+                <div class=" form_data">
+                    <label for="reg_username">UserName</label>
+                    <input type="text"id="reg_username"placeholder="Enter UserName" >
+                </div>
+                <div class=" form_data">
+                    <label for="customerName">Name</label>
+                    <input type="text"id="customerName"placeholder="Enter Name" >
+                </div>
+                <div class = btn_sec>
+                    <button type="submit">Register</button>
+                </div>
+            </form>
+        </div>
     </div>
     <script src="/js/register.js"></script>
 </body>

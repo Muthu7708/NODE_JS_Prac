@@ -16,21 +16,35 @@
         <div class="main_container">
             <div class = 'Welcome_container'>
                 <h1>Welcome to My shop</h1>
-                <img src="src/images/img2.jpg" alt="banner" >
+                <div class = 'banner'>
+                    <img src="src/images/img2.jpg" alt="banner" class = 'active'>
+                    <img src="src/images/img3.jpg" alt="banner">
+                    <img src="src/images/img4.jpg" alt="banner" >
+                </div>
+                <div class = 'move_btn_sec'>
+                    <button class="move_banner" id = 'left_side'> < </button>
+                    <button class = 'move_banner' id = 'right_side'> > </button>
+                </div>
+                <div class = 'text_sec'>
+                    <h3>Banner</h3>
+                   <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolores eos sint deserunt iusto quo deleniti delectus unde sunt voluptatem laborum pariatur amet provident ipsum reiciendis, natus velit, ipsam odit rem.
+                   Impedit, in quasi hic sed autem ipsa itaque maiores commodi ad non ducimus facilis assumenda eaque perspiciatis tempore aperiam velit aliquid ipsam quidem laboriosam repudiandae temporibus? Nobis reprehenderit eligendi sequi!</p>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui a dolorem in labore beatae eligendi numquam exercitationem, quibusdam veniam. Eos sed at qui, voluptate aliquam vero dicta totam. Commodi, esse? Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates corporis reiciendis neque repellat laborum consequuntur qui eos sit voluptate. Earum asperiores ex sequi. A possimus tempora numquam odit hic delectus?</p>
+                </div>
             </div>
             <div class = 'login_container'>
-                <h5>Employee Login</h5>
+                <h4>Employee Login</h4>
                 <form id="loginForm">
                     <div class="form-data">
                         <label for="username"> User Name</label>
                         <input type="text"id="username" placeholder="Enter Username" >
                     </div>
                     <div class="form-data">
-                        <label for="password"> Password </label>
-                        <input type="text"id="password" placeholder="Enter Password" >
+                        <label for="userPassword"> Password </label>
+                        <input type="text"id="userPassword" placeholder="Enter Password" >
                     </div>
                     <div class="sbt_btn">
-                        <button type="submit">Login</button>
+                        <button type="submit" id ='submit_btn' >Login</button>
                     </div>
                 </form>
                 <div class = btn_section>
@@ -40,13 +54,26 @@
                 <div class = 'ad_sec'> 
                     <img src="src/images/img1.jpg" alt="ad" >
                 </div>
+                <div class = 'desclaimer'>
+                    <h3>cation</h3>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Rerum odio beatae mollitia consectetur soluta deleniti. Corrupti reiciendis blanditiis maxime vitae placeat aliquam delectus obcaecati, aut commodi minus nihil corporis accusamus.</p>
+                </div>
             </div>
         </div>
     </div>
-    <div class = 'moving_slide'>
-            <div>
-                <h4>moving slides go here</h4>
-            </div>
+    <div class = 'slide-sec' id = 'slides'>
+        <script>
+            array = ['img1.jpg', 'img2.jpg', 'img3.jpg','img4.jpg', 'img5.jpg','img6.jpg','img7.jpg','img8.jpg','muthu.jpg','img7.jpg','img8.jpg','muthu.jpg']
+            let slides = document.getElementById('slides');
+            array.forEach(element => {
+                let img = document.createElement('img')
+                img.src = `src/images/${element}`
+                img.className ='moving_slide' 
+                slides.appendChild(img)
+            });
+            
+        </script>
+                
     </div>
     <div class = 'footer'>
 

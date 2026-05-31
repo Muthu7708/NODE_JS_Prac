@@ -1,31 +1,47 @@
-const loginService = async (data) => {
-
-    const { username, userPassword } = data;
-
-    if (username === 'admin' && userPassword === '1234') {
-
-        return {
-            success: true,
-            message: 'Login Successful'
-        };
+const db = require('../config/db.js')
+const { Usermodel } = require('../models/Usermodel.js')
+class authService{
+    constructor() {
+        this.userModel = new Usermodel();
     }
+    async loginService (data)  {
+        const { username, userPassword } = data;
+        // console.log(username)
+        // process.exit();
+        if (username === 'admin' && userPassword === '1234') {
+            return {
+                success: true,
+                message: 'Login Successful',
+                role    : 'admin',
+                username: 'admin'
+            };
+        }else if(username !== 'admin' && userPassword !== '1234'){
 
-    return {
-        success: false,
-        message: 'Invalid Credentials'
+            return{
+                success:true,
+                message: 'login successful',
+                username: 'User',
+                role    : 'User'
+            }
+        }else{
+            return {
+                success: false,
+                message: 'Invalid Credentials'
+            };
+        }
+        
     };
-};
 
-const registerService = async (data) => {
-
-    return {
-        success: true,
-        message: 'Registration Successful',
-        data
+    async registerUser (data)  {
+        const ExistingUser = await this.userModel.findUser(data.UserMobNo);
+        if(ExistingUser){
+            throw new error ('user is already existing')
+        }
+        const result = await this.userModel.createUser(data);
+        return{
+            message: 'user registerd',
+            data: result
+        }
     };
-};
-
-module.exports = {
-    loginService,
-    registerService
-};
+}
+module.exports = {authService};

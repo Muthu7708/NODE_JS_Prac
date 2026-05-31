@@ -1,5 +1,4 @@
 const getAllEmployees = async () => {
-
     return [
         {
             id: 1,

@@ -1,6 +1,10 @@
 const authMiddleware = (req, res, next) => {
 
-    console.log('Checking Authentication');
+    if (!req.session.user) {
+        return res.status(401).json({
+            message: 'Please login first'
+        });
+    }
 
     next();
 };
