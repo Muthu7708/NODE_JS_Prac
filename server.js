@@ -26,8 +26,10 @@ app.get('/', (req, res) => {
 
 // Routes
 app.use('/auth', require('./backend/routes/authRoute'));
-app.use('/employee', require('./backend/routes/employeeRoute'));
-app.use('/attendance', require('./backend/routes/attendanceRoute'));
+app.use('/admin',require('./backend/routes/adminRoute'));
+app.use('/api',require('./backend/routes/adminRoute'));
+// app.use('/employee', require('./backend/routes/employeeRoute'));
+// app.use('/attendance', require('./backend/routes/attendanceRoute'));
 
 app.listen(PORT, () => {
     console.log(`Server running on port ${PORT}`);

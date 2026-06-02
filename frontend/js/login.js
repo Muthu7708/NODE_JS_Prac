@@ -3,9 +3,7 @@ const API_BASE = 'http://localhost:3002';
 const loginForm = document.getElementById('loginForm');
 const registerBtn = document.getElementById('new_user_reg');
 registerBtn.addEventListener('click', () => {
-
     window.location.href = '/auth/register';
-
 });
 const RightSideBtn = document.getElementById('right_side')
 const LeftSideBtn = document.getElementById('left_side');
@@ -16,7 +14,6 @@ LeftSideBtn.addEventListener('click', function(){
     changeSlide()
  })
 AllImages = document.querySelectorAll('.banner img')
-console.log(AllImages)
 let index = 0;
 function changeSlide(){
     AllImages[index].classList.remove('active');
@@ -45,7 +42,8 @@ loginForm.addEventListener('submit', async (event) => {
             })
         });
         const data = await response.json();
-        // console.log(data);
+        console.log(data);
+        // process.exit()
         if (data.role === 'User') {
             window.location.href = '/auth/dashboard';
         }else if(data.success && data.role ==='admin'){

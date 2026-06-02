@@ -7,28 +7,37 @@ class authService{
     async loginService (data)  {
         const { username, userPassword } = data;
         // console.log(username)
-        // process.exit();
-        if (username === 'admin' && userPassword === '1234') {
-            return {
-                success: true,
-                message: 'Login Successful',
-                role    : 'admin',
-                username: 'admin'
-            };
-        }else if(username !== 'admin' && userPassword !== '1234'){
-
-            return{
-                success:true,
-                message: 'login successful',
-                username: 'User',
-                role    : 'User'
+        // 
+        const ExistuserName  = await this.userModel.CheckUser(data.username)
+        console.log(ExistuserName)
+        if (ExistuserName.length > 0){
+            if (username === 'admin' && userPassword === '1234') {
+                return {
+                    success: true,
+                    message: 'Login Successful',
+                    role    : 'admin',
+                    username: 'admin'
+                };
+            }else if(username !== 'admin' && userPassword !== '1234'){
+                    
+                return{
+                    success:true,
+                    message: 'login successful',
+                    username: username,
+                    role    : 'User'
+                }
+            }else{
+                return {
+                    success: false,
+                    message: 'Invalid Credentials'
+                };
             }
-        }else{
-            return {
-                success: false,
-                message: 'Invalid Credentials'
-            };
+    }else{
+        return{
+            success: false,
+            message:'Invalid credential'
         }
+    }
         
     };
 

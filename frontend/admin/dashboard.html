@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -10,13 +11,67 @@
 </head>
 
 <body>
-
+    <div class = 'header'>
+        <div class = 'logo'>
+            <img src = '/src/images/img1.jpg'>
+            <h6>Company slogan</h6>
+        </div>
+        <h2>Company Name</h2>
+        <div class = 'profile_sec'>
+            <h4> welcome Admin </h4>
+        </div>
+    </div>
     <div class="container">
+        <nav class = 'navbar' >
+            <div id = 'dashboard_nav'>
+                
+                <!-- <ol> -->
+                    <!-- <li><a href= "/auth/Dashboard">Dashboard</a></li>
+                    <li><a href= "/auth/employees">Employees</a></li>
+                    <li><a href= "/auth/departments">Departments</a></li>
+                    <li><a href= "/auth/projects">Projects</a></li>
+                    <li><a href= "/auth/performance">Performance</a></li>
+                    <li><a href= "/auth/settings">Settings</a></li> -->
+                    <!-- <li><a href= "/auth/admin/dashboard">Dashboard</a></li>
+                    <li><a href= "#">Projects</a></li>
+                    <li><a href= "/auth/admin/Employees">Employees</a></li>
+                    <li><a href= "#">Departments</a></li>
+                    <li><a href= "#">Departments</a></li>
+                    <li><a href= "#">Departments</a></li>
+                    <li><a href= "#">Departments</a></li>
+                    <li><a href= "#">Departments</a></li> -->
+                    <!-- <button id = 'logout_btn' onclick="LogOut()">log out</button> -->
+                    <!-- <li><a href= "/auth/employees">Employees</a></li> -->
 
-        <h1>Employee Dashboard</h1>
-
-        <p>Welcome to Dashboard</p>
-
+                <!-- </ol> -->
+            </div>
+        </nav>
+        <div class="dash_content">
+            <div class = 'welcome_sec'>
+                <h1>Welcome to the Admin Dashboard</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate. Doloribus, quisquam. Voluptas, voluptate. Doloribus, quisquam.</p>
+            </div>
+            <div class = 'card_sec'>
+                <div class = 'card'>
+                    <h3>Total Employees</h3>
+                    <p id = "total_emp" >0</p>
+                </div>
+                <div class = 'card'>
+                    <h3>Total Departments</h3>
+                    <p>10</p>
+                </div>
+                <div class = 'card'>
+                    <h3>Total Projects</h3>
+                    <p>25</p>
+                </div>
+                <div class = 'card'>
+                    <h3>Total Employees</h3>
+                    <p>150</p>
+                </div>
+                
+            </div>
+            
+        </div>
     </div>
 
     <script src="/js/dashboard.js"></script>
