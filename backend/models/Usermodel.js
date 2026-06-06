@@ -59,17 +59,6 @@ class Usermodel{
         })
         
     }
-    // async getAllUsers(){
-    //     const sql = `SELECT count(*) as totalemloyees FROM users`
-       
-    //     const result = await db.query(sql)
-        
-    //     return result[0].totalemployees;
-    //     // res.json({
-    //     //     success: true,
-    //     //     totalemloyees: result[0].totalemloyees
-    //     // })
-    // }
     getAllUsers() {
         return new Promise((resolve, reject) => {
             const sql = `SELECT COUNT(*) AS totalemployees FROM users`;

@@ -71,12 +71,50 @@ body{
     padding: 10px;
     display: block;
 }
-.dash_content{
+.dash_content, .employees_container{
     flex: 1;
     border: 1px solid bisque;
     height: 100vh;  
     display: flex;
     flex-direction: column;
+}
+#create_employee_form{
+    width: 60%;
+    border: 1px solid bisque;
+    padding: 10px;
+    align-self: center;
+    
+}
+.form_data{
+    display: flex;
+    padding-bottom: 10px;
+    padding-top: 3px;
+    gap: 10px;
+    padding-right: 13px;
+    justify-content: space-between;
+}
+.form_data label{
+    width: 150px;
+    justify-content: start;
+    text-align: start;
+    padding-left: 10px;
+    
+}
+.form_data input{
+    flex: 1;
+    padding: 10px;
+    border-radius: 10px;
+    border:1px solid wheat;
+    background-color: rgb(28, 21, 34);
+    border: 1px solid white ;
+    color: white;
+}
+#create_emp_btn{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: rgb(13, 13, 28);
+    color : whitesmoke;
+    border-radius: 10px;
+    padding: 10px;
 }
 .card_sec{
     display: flex;
@@ -93,6 +131,19 @@ body{
     border-radius: 10px;
     background-color: rgb(28, 21, 34);
     color: white;
+}
+.sub-menu{
+    display: none;
+    list-style: none;
+    padding-left: 40px;
+}
+
+.sub-menu li{
+    margin: 8px 0;
+}
+
+.sub-menu a{
+    text-decoration: none;
 }
 .main_container{
     display: flex;

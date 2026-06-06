@@ -20,5 +20,21 @@ class Admincontroller{
             })
         }
     }
+    createEmployee = async (req,res) => {
+        const { empName, empEmail, empPassword, empDepartment, empPosition } = req.body;
+        try {
+            const result = await this.AdminService.createEmployee(empName, empEmail, empPassword, empDepartment, empPosition);
+            res.json({
+                success: true,
+                message: 'Employee created successfully',
+                employee: result
+            });
+        } catch (error) {
+            res.status(500).json({
+                success: false,
+                message: error.message
+            });
+        }
+    }
 }
 module.exports = { Admincontroller }

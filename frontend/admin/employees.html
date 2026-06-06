@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+    <div class = 'header'>
+        <div class = 'logo'>
+            <img src = '/src/images/img1.jpg'>
+            <h6>Company slogan</h6>
+        </div>
+        <h2>Company Name</h2>
+        <div class = 'profile_sec'>
+            <h4> welcome Admin </h4>
+        </div>
+    </div>
+    <div class="container">
+        <nav class = 'navbar' >
+            <div id = 'dashboard_nav'>
+                
+            </div>
+        </nav>
+        <div class = "employees_container">
+            <h1> Create Employee</h1>
+            <form id = 'create_employee_form'>
+                <div class = 'form_data'>
+                    <label for="emp_name">Employee Name</label>
+                    <input type="text" id="emp_name" placeholder="Enter Employee Name">
+                </div>
+                <div class = 'form_data'>
+                    <label for="emp_email">Employee Email</label>
+                    <input type="email" id="emp_email" placeholder="Enter Employee Email">
+                </div>
+                <div class = 'form_data'>
+                    <label for="emp_password">Employee Password</label>
+                    <input type="password" id="emp_password" placeholder="Enter Employee Password">
+                </div>
+                <div class = 'form_data'>
+                    <label for="emp_department">Employee Department</label>
+                    <input type="text" id="emp_department" placeholder="Enter Employee Department">
+                </div>
+                <div class = 'form_data'>
+                    <label for="emp_position">Employee Position</label>
+                    <input type="text" id="emp_position" placeholder="Enter Employee Position">
+                </div>
+                <div class = 'sbt_btn'>
+                    <button type="submit" id ='create_emp_btn' >Create Employee</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    <script src="/js/employees.js"></script>
+    <script src="/js/layout.js" defer></script>
+</body>
+</html>

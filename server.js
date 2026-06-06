@@ -28,6 +28,8 @@ app.get('/', (req, res) => {
 app.use('/auth', require('./backend/routes/authRoute'));
 app.use('/admin',require('./backend/routes/adminRoute'));
 app.use('/api',require('./backend/routes/adminRoute'));
+app.use('/employees',require('./backend/routes/adminRoute'));
+// app.use('/api',require('./backend/routes/adminRoute'));
 // app.use('/employee', require('./backend/routes/employeeRoute'));
 // app.use('/attendance', require('./backend/routes/attendanceRoute'));
 

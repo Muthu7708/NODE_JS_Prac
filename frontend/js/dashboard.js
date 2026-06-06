@@ -19,4 +19,38 @@ async function GetTotEmp(){
 }
 document.addEventListener('DOMContentLoaded', () => {
     GetTotEmp();
+    // const EmpSbmtBtn = document.getElementById('create_emp_btn')
+    // EmpSbmtBtn.addEventListener('click', async (e) => {
+    //     e.preventDefault();
+    //     const empName = await document.getElementById('emp_name').value;
+    //     const empEmail = await document.getElementById('emp   _email').value;
+    //     const empPassword = await document.getElementById('emp_password').value;
+    //     const empRole = await document.getElementById('emp_role').value;
+    //     try {
+    //         const response = await fetch(`${API_BASE}/admin/create`, {
+    //             method: 'POST',
+    //             headers: {
+    //                 'Content-Type': 'application/json'
+    //             },
+    //             body: JSON.stringify({
+    //                 empName,
+    //                 empEmail,
+    //                 empPassword,
+    //                 empRole
+    //             })
+    //         });
+    //         const data = await response.json();
+    //         if (data.success) {
+    //             alert(data.message);
+    //             GetTotEmp();
+    //         } else {
+    //             alert(data.message);
+    //         }
+    //     } catch (error) {
+    //         console.log(error);
+    //     }
+    // })
+    // LogOutBtn.addEventListener('click', LogOut);
+
 });
+

@@ -42,7 +42,7 @@ loginForm.addEventListener('submit', async (event) => {
             })
         });
         const data = await response.json();
-        console.log(data);
+        // console.log(data);
         // process.exit()
         if (data.role === 'User') {
             window.location.href = '/auth/dashboard';
